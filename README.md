@@ -1,23 +1,26 @@
-# 이성목 센터장실 · 7개 팀 클로드 작업실
+# 이성목 센터장실 · 8개 본부 클로드 작업실
 
-맥 미니의 7개 팀 클로드 세션 진행 상황을 Pickle `작업실` 미니앱과 동기화하는 저장소입니다.
+맥 미니의 8개 본부·10개 클로드 세션 진행 상황을 Pickle `작업실` 미니앱과 동기화하는 저장소입니다.
 
-## 팀별 상태 파일 (`sessions/*.json`)
+## 본부별 상태 파일 (`sessions/*.json`)
 
-- `sessions/team1.json` — 1. 기본개념팀
-- `sessions/team2.json` — 2. 핵심요약집팀
-- `sessions/team3.json` — 3. 기출회독팀
-- `sessions/team4.json` — 4. 회차별문제집팀
-- `sessions/team5.json` — 5. 예상문제집팀
-- `sessions/team6.json` — 6. 모의고사팀
-- `sessions/team7.json` — 7. 광고팀
+- `sessions/div1.json` — 1. 기본개념본부
+  - `sessions/div1_typeset.json` — 1-1. 조판팀 (기본개념본부)
+  - `sessions/div1_review.json` — 1-2. 검수팀 (기본개념본부)
+- `sessions/div2.json` — 2. 핵심요약본부
+- `sessions/div3.json` — 3. 기출회독본부
+- `sessions/div4.json` — 4. 기출문제본부
+- `sessions/div5.json` — 5. 예상문제본부
+- `sessions/div6.json` — 6. 모의고사본부
+- `sessions/div7.json` — 7. 디자인본부
+- `sessions/div8.json` — 8. 광고본부
 
 ## JSON 형식
 
 ```json
 {
-  "id": "team1",
-  "name": "1. 기본개념팀",
+  "id": "div1",
+  "name": "1. 기본개념본부",
   "status": "active",
   "summary": "현재 작업 한 줄 요약",
   "tasks": [
